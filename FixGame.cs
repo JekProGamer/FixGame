@@ -285,7 +285,7 @@ public class FixGamePlugin : BasePlugin
             var Nade_Name = getnade.ToCustomGrenadeName(player, GetValues);
             if (string.IsNullOrEmpty(Nade_Name)) return;
 
-            bool mp_teammates_are_enemies = ConVar.Find("mp_teammates_are_enemies")?.GetPrimitiveValue<bool>() ?? false;
+            bool mp_teammates_are_enemies = ConVar<bool>.Find("mp_teammates_are_enemies")?.Value ?? false;
 
             foreach (var players in Helper.GetPlayersController(true, false, false))
             {
@@ -617,7 +617,7 @@ public class FixGamePlugin : BasePlugin
                 }, TimerFlags.STOP_ON_MAPCHANGE);
             }
 
-            bool teammatesAreEnemies = ConVar.Find("mp_teammates_are_enemies")!.GetPrimitiveValue<bool>();
+            bool teammatesAreEnemies = ConVar<bool>.Find("mp_teammates_are_enemies")!.Value;
             bool ValidHit = victim.IsValid(true) && attacker.IsValid(true) && attacker != victim && (teammatesAreEnemies || attacker.TeamNum != victim.TeamNum);
             
             if(Configs.Instance.Sounds_MuteKnife == 2 && attacker != victim && g_Main.Player_Data.TryGetValue(attacker.Slot, out var attacker_handle))
