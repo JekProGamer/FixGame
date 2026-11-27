@@ -1,0 +1,36 @@
+{
+	"PrintToChatToPlayer.ReloadPlugin.Not.Allowed": "{green}[Game Manager] {darkred}У вас нет прав",
+	"PrintToChatToPlayer.ReloadPlugin.Successfully": "{green}[Game Manager] {grey}Плагин успешно {lime}перезагружен",
+	
+	"PrintToChatToPlayer.Toggle.AntiAimPunch.Not.Allowed": "{green}[Game Manager] {darkred}У вас нет прав",
+	"PrintToChatToPlayer.Toggle.AntiAimPunch.Enabled": "{green}[Game Manager] {grey}Отключение тряски экрана при попадании теперь {lime}включено",
+	"PrintToChatToPlayer.Toggle.AntiAimPunch.Disabled": "{green}[Game Manager] {grey}Отключение тряски экрана при попадании теперь {darkred}выключено",
+
+	"PrintToChatToPlayer.Toggle.MuteSounds_1.Not.Allowed": "{green}[Game Manager] {darkred}У вас нет прав",
+	"PrintToChatToPlayer.Toggle.MuteSounds_1.Enabled": "{green}[Game Manager] {grey}Отключение звука попадания в голову теперь {lime}включено",
+	"PrintToChatToPlayer.Toggle.MuteSounds_1.Disabled": "{green}[Game Manager] {grey}Отключение звука попадания в голову теперь {darkred}выключено",
+
+	"PrintToChatToPlayer.Toggle.MuteSounds_2.Not.Allowed": "{green}[Game Manager] {darkred}У вас нет прав",
+	"PrintToChatToPlayer.Toggle.MuteSounds_2.Enabled": "{green}[Game Manager] {grey}Отключение звука попадания в тело теперь {lime}включено",
+	"PrintToChatToPlayer.Toggle.MuteSounds_2.Disabled": "{green}[Game Manager] {grey}Отключение звука попадания в тело теперь {darkred}выключено",
+
+	"PrintToChatToPlayer.Toggle.MuteSounds_3.Not.Allowed": "{green}[Game Manager] {darkred}У вас нет прав",
+	"PrintToChatToPlayer.Toggle.MuteSounds_3.Enabled": "{green}[Game Manager] {grey}Дополнительные звуки теперь {lime}включены",
+	"PrintToChatToPlayer.Toggle.MuteSounds_3.Disabled": "{green}[Game Manager] {grey}Дополнительные звуки теперь {darkred}выключены",
+	
+	"PrintToChatToPlayer.AntiFlood.Blocked": "{green}[Game Manager] {grey}Прекратите флудить! Чат заблокирован на {green}{0}{grey} сек.",
+
+	"PrintToChatToPlayer.BlockCommands": "{green}[Game Manager] {darkred}Команда {green}[{0}] {darkred}запрещена на сервере",
+	
+	"PrintToChatToPlayer.Filter.IPs": "{green}[Game Manager] {grey}Обмен IP-адресами в чате запрещён",
+	"PrintToChatToPlayer.Filter.URLs": "{green}[Game Manager] {grey}Обмен ссылками на сайты в чате запрещён",
+
+	"PrintToChatToPlayer.HideChat.Warning": "{darkred}-------------------------------------------------------{nextline}{green}[Game Manager] {darkred}HUD чата будет скрыт через {lime}{0} сек. {nextline}{green}[Game Manager] {darkred}Пожалуйста, откройте {lime}чат {darkred}на клавиатуре, чтобы временно увидеть сообщения{nextline}{darkred}-------------------------------------------------------",
+
+	"PrintToChatToPlayer.NameChanging.Warning": "{green}[Game Manager] {grey}Смена имени запрещена на этом сервере {nextline}{green}[Game Manager] {grey}Вы были перемещены в наблюдатели",
+	"PrintToChatToPlayer.NameChanging.Mode1.Blocked": "{green}[Game Manager] {grey}Вам запрещено присоединяться к команде{nextline}{green}[Game Manager] {grey}Прекратите менять имя и подождите {lime}{0} секунд",
+	"PrintToCenterToPlayer.NameChanging.Mode1.Blocked": "<font class='fontSize-m' color='#ff5555'>Смена имени запрещена!</font> <br> <font class='fontSize-m'>Вы будете разблокированы через</font> <br> <font class='fontSize-m' color='#7CFC00'> {0} секунд</font> <br> <font color='#fa00e4'>Если вы продолжите менять имя, таймер сбросится</font>",
+	"PrintToChatToPlayer.NameChanging.Mode1.UnBlocked": "{green}[Game Manager] {grey}Вы были {lime}разблокированы! {grey}Теперь вы можете присоединиться к команде",
+	"PrintToChatToPlayer.NameChanging.Mode2.Blocked": "{green}[Game Manager] {grey}Вам запрещено присоединяться к команде{nextline}{green}[Game Manager] {grey}Вы будете кикнуты через {lime}{0} секунд",
+	"PrintToCenterToPlayer.NameChanging.Mode2.Blocked": "<font class='fontSize-l' color='#ff5555'>Смена имени запрещена!</font> <br><br> <font class='fontSize-m'>Вы будете кикнуты через</font> <br> <font class='fontSize-m' color='#7CFC00'>{0} секунд</font> <br>"
+}
