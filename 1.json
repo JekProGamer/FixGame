@@ -44,22 +44,22 @@
   // Block Players Radio?
   // true = Yes
   // false = No
-  "BlockRadio": false,
+  "BlockRadio": true,
 
   // Block Bot Radio?
   // true = Yes
   // false = No
-  "BlockBotRadio": false,
+  "BlockBotRadio": true,
 
   // Block Players Radio When Throw Grenades?
   // true = Yes
   // false = No
-  "BlockGrenadesRadio": false,
+  "BlockGrenadesRadio": true,
 
   // Block Chat Wheel?
   // true = Yes
   // false = No
-  "BlockChatWheel": false,
+  "BlockChatWheel": true,
 
   // Block Players Ping?
   // 0 = No
@@ -75,7 +75,7 @@
   // Block Bots (Permanently Remove bots)?
   // true = Yes
   // false = No
-  "BlockBots": false,
+  "BlockBots": true,
 
   // Block When Map Sending Messages
   // 0 = No
@@ -472,7 +472,7 @@
   // Ignore Join Team Messages?
   // true = Yes
   // false = No
-  "Ignore_JoinTeamMessages": false,
+  "Ignore_JoinTeamMessages": true,
 
   // Ignore [PLANTING!] When Player Start Planting Bomb Messages?
   // true = Yes
