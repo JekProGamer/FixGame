@@ -10,10 +10,10 @@
     <Configuration>Release</Configuration>
     <DebugType>none</DebugType>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-      <AssemblyName>FixGame</AssemblyName>
+    <AssemblyName>FixGame</AssemblyName>
     <RootNamespace>FixGame</RootNamespace>
+    <SharedOutputPath>$(MSBuildProjectDirectory)\bin\Release\addons\counterstrikesharp\shared\</SharedOutputPath>
   </PropertyGroup>
-
 
   <ItemGroup>
     <PackageReference Include="CounterStrikeSharp.API" Version="*" />
@@ -23,4 +23,16 @@
   <ItemGroup>
     <None Update="lang\**\*.*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
+
+  <!-- Move Microsoft.* runtime dependencies into CounterStrikeSharp shared/.
+       Each assembly must be in shared/<AssemblyName>/<AssemblyName>.dll. -->
+  <Target Name="MoveMicrosoftAssembliesToCounterStrikeSharpShared" AfterTargets="Build">
+    <ItemGroup>
+      <_MicrosoftSharedAssembly Include="$(OutputPath)Microsoft.*.dll" />
+    </ItemGroup>
+    <MakeDir Directories="@(_MicrosoftSharedAssembly->'$(SharedOutputPath)%(Filename)')" />
+    <Move
+      SourceFiles="@(_MicrosoftSharedAssembly)"
+      DestinationFiles="@(_MicrosoftSharedAssembly->'$(SharedOutputPath)%(Filename)\%(Filename)%(Extension)')" />
+  </Target>
 </Project>
